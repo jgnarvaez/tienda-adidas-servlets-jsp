@@ -1,0 +1,22 @@
+# Maven build directory
+target/
+
+# IDE files and metadata
+.project
+.classpath
+.settings/
+.idea/
+*.iml
+*.iws
+.metadata/
+Servers/
+
+# Temp and logs
+*.log
+*.tmp
+tmp/
+
+# OS generated files
+Thumbs.db
+Desktop.ini
+.DS_Store

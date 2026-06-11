@@ -1,0 +1,736 @@
+/* ==========================================================================
+   ADIDAS COLOMBIA - SISTEMA DE ESTILOS PREMIUM
+   ========================================================================== */
+
+:root {
+    --adidas-black: #000000;
+    --adidas-white: #ffffff;
+    --adidas-grey-dark: #212529;
+    --adidas-grey-medium: #707070;
+    --adidas-grey-light: #f5f5f5;
+    --adidas-grey-border: #e2e8f0;
+    
+    --success-color: #2e7d32;
+    --success-bg: #e8f5e9;
+    --error-color: #c62828;
+    --error-bg: #ffebee;
+    --warning-color: #ef6c00;
+    --warning-bg: #fff3e0;
+    
+    --font-primary: 'Inter', sans-serif;
+    --font-accent: 'Outfit', sans-serif;
+    --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.05);
+    --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+    
+    --transition-fast: 0.2s ease;
+    --transition-normal: 0.3s ease;
+}
+
+/* Restablecimiento Básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-primary);
+    background-color: var(--adidas-grey-light);
+    color: var(--adidas-black);
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* CABECERA Y NAVEGACIÓN */
+.main-header {
+    background-color: var(--adidas-black);
+    color: var(--adidas-white);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: var(--shadow-md);
+}
+
+.header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: var(--adidas-white);
+    gap: 0.5rem;
+}
+
+.adidas-logo {
+    transition: transform var(--transition-fast);
+}
+
+.logo-container:hover .adidas-logo {
+    transform: scale(1.05);
+}
+
+.logo-text {
+    font-family: var(--font-accent);
+    font-weight: 900;
+    font-size: 1.8rem;
+    letter-spacing: -1px;
+    text-transform: lowercase;
+}
+
+.main-nav {
+    display: flex;
+    align-items: center;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+    align-items: center;
+}
+
+.nav-links a {
+    color: var(--adidas-white);
+    text-decoration: none;
+    font-family: var(--font-accent);
+    font-weight: 600;
+    font-size: 0.95rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 0.5rem 0.8rem;
+    transition: all var(--transition-fast);
+    border-bottom: 2px solid transparent;
+}
+
+.nav-links a:hover {
+    color: var(--adidas-white);
+    border-bottom-color: var(--adidas-white);
+}
+
+.nav-links .btn-logout {
+    background-color: var(--adidas-grey-dark);
+    border: 1px solid var(--adidas-white);
+    border-radius: 4px;
+}
+
+.nav-links .btn-logout:hover {
+    background-color: var(--adidas-white);
+    color: var(--adidas-black);
+}
+
+.user-bar {
+    background-color: var(--adidas-grey-dark);
+    color: var(--adidas-white);
+    text-align: right;
+    padding: 0.4rem 2rem;
+    font-size: 0.8rem;
+    border-top: 1px solid #333;
+}
+
+.user-bar strong {
+    color: #00e676;
+}
+
+/* CONTENIDO PRINCIPAL */
+.main-content {
+    flex: 1;
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 2.5rem 2rem;
+}
+
+/* CONTENEDORES Y TARJETAS DE FORMULARIO */
+.form-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1.5rem 0;
+}
+
+.form-card {
+    background-color: var(--adidas-white);
+    border: 1px solid var(--adidas-grey-border);
+    padding: 3rem;
+    border-radius: 8px;
+    box-shadow: var(--shadow-lg);
+    width: 100%;
+    max-width: 500px;
+    transition: transform var(--transition-normal);
+}
+
+.form-card.large {
+    max-width: 700px;
+}
+
+.form-card.search-card {
+    max-width: 650px;
+}
+
+.form-card:hover {
+    transform: translateY(-2px);
+}
+
+.form-card h2 {
+    font-family: var(--font-accent);
+    font-weight: 900;
+    font-size: 2rem;
+    text-transform: uppercase;
+    letter-spacing: -0.5px;
+    margin-bottom: 0.5rem;
+    position: relative;
+    padding-bottom: 0.75rem;
+}
+
+.form-card h2::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 50px;
+    height: 4px;
+    background-color: var(--adidas-black);
+}
+
+.form-subtitle {
+    color: var(--adidas-grey-medium);
+    font-size: 0.9rem;
+    margin-bottom: 2rem;
+}
+
+/* FORMULARIOS ADIDAS */
+.adidas-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.form-group-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+@media (max-width: 600px) {
+    .form-group-row {
+        grid-template-columns: 1fr;
+    }
+}
+
+.form-group label {
+    font-weight: 600;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group input[type="password"],
+.form-group input[type="tel"],
+.form-group input[type="number"],
+.form-group select,
+.form-group textarea {
+    padding: 0.8rem 1rem;
+    border: 1px solid var(--adidas-grey-border);
+    border-radius: 4px;
+    font-family: var(--font-primary);
+    font-size: 0.95rem;
+    outline: none;
+    transition: all var(--transition-fast);
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: var(--adidas-black);
+    box-shadow: 0 0 0 3px rgba(0, 0, 0, 0.15);
+}
+
+.form-group checkbox-group {
+    flex-direction: row;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.checkbox-group {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    cursor: pointer;
+}
+
+.checkbox-group input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+    accent-color: var(--adidas-black);
+}
+
+.checkbox-group label {
+    font-weight: 400;
+    font-size: 0.85rem;
+    text-transform: none;
+    cursor: pointer;
+}
+
+/* BOTONES */
+.btn-primary {
+    background-color: var(--adidas-black);
+    color: var(--adidas-white);
+    border: 2px solid var(--adidas-black);
+    padding: 0.9rem 1.8rem;
+    font-family: var(--font-accent);
+    font-weight: 900;
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all var(--transition-fast);
+    text-align: center;
+    text-decoration: none;
+}
+
+.btn-primary:hover {
+    background-color: var(--adidas-white);
+    color: var(--adidas-black);
+}
+
+.btn-secondary {
+    background-color: var(--adidas-white);
+    color: var(--adidas-black);
+    border: 2px solid var(--adidas-black);
+    padding: 0.9rem 1.8rem;
+    font-family: var(--font-accent);
+    font-weight: 900;
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all var(--transition-fast);
+    text-align: center;
+    text-decoration: none;
+}
+
+.btn-secondary:hover {
+    background-color: var(--adidas-black);
+    color: var(--adidas-white);
+}
+
+.btn-tertiary {
+    background-color: transparent;
+    color: var(--adidas-grey-medium);
+    border: none;
+    padding: 0.5rem;
+    font-weight: 600;
+    text-decoration: underline;
+    cursor: pointer;
+    transition: color var(--transition-fast);
+    text-align: center;
+}
+
+.btn-tertiary:hover {
+    color: var(--adidas-black);
+}
+
+.form-footer {
+    margin-top: 1.5rem;
+    text-align: center;
+    font-size: 0.85rem;
+    color: var(--adidas-grey-medium);
+}
+
+.form-footer a {
+    color: var(--adidas-black);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.form-footer a:hover {
+    text-decoration: underline;
+}
+
+/* ALERTAS Y MENSAJES */
+.alert-box {
+    padding: 1rem;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    margin-bottom: 1.5rem;
+    border: 1px solid;
+}
+
+.alert-box.error {
+    background-color: var(--error-bg);
+    color: var(--error-color);
+    border-color: #ffcdd2;
+}
+
+.alert-box.success {
+    background-color: var(--success-bg);
+    color: var(--success-color);
+    border-color: #c8e6c9;
+}
+
+/* CONTROL DE ESTADOS (EXITO / ERROR) */
+.status-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 50vh;
+}
+
+.status-card {
+    background-color: var(--adidas-white);
+    border: 1px solid var(--adidas-grey-border);
+    padding: 4rem 3rem;
+    border-radius: 8px;
+    box-shadow: var(--shadow-lg);
+    text-align: center;
+    max-width: 500px;
+    width: 100%;
+}
+
+.status-icon {
+    font-size: 3.5rem;
+    width: 80px;
+    height: 80px;
+    line-height: 80px;
+    border-radius: 50%;
+    margin: 0 auto 2rem;
+}
+
+.status-card.success .status-icon {
+    background-color: var(--success-bg);
+    color: var(--success-color);
+}
+
+.status-card.error .status-icon {
+    background-color: var(--error-bg);
+    color: var(--error-color);
+}
+
+.status-card h2 {
+    font-family: var(--font-accent);
+    font-weight: 900;
+    font-size: 1.8rem;
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+}
+
+.status-card p {
+    color: var(--adidas-grey-medium);
+    margin-bottom: 2rem;
+}
+
+.status-actions {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+}
+
+/* PÁGINA BIENVENIDO */
+.welcome-container {
+    display: flex;
+    justify-content: center;
+    padding: 2rem 0;
+}
+
+.welcome-card {
+    background-color: var(--adidas-white);
+    border: 1px solid var(--adidas-grey-border);
+    border-radius: 8px;
+    box-shadow: var(--shadow-lg);
+    padding: 3rem;
+    max-width: 800px;
+    width: 100%;
+}
+
+.badge {
+    background-color: var(--adidas-black);
+    color: var(--adidas-white);
+    padding: 0.3rem 0.8rem;
+    font-family: var(--font-accent);
+    font-weight: 600;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    border-radius: 20px;
+    display: inline-block;
+    margin-bottom: 1rem;
+}
+
+.welcome-card h1 {
+    font-family: var(--font-accent);
+    font-weight: 900;
+    font-size: 2.5rem;
+    text-transform: uppercase;
+    margin-bottom: 0.5rem;
+}
+
+.welcome-message {
+    color: var(--adidas-grey-medium);
+    font-size: 1.1rem;
+    margin-bottom: 2.5rem;
+}
+
+.user-details-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    background-color: var(--adidas-grey-light);
+    padding: 2rem;
+    border-radius: 6px;
+    margin-bottom: 2.5rem;
+    border: 1px solid #eaeaea;
+}
+
+@media (max-width: 600px) {
+    .user-details-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.detail-item {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+}
+
+.detail-item.full-width {
+    grid-column: 1 / -1;
+}
+
+.detail-label {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    font-weight: 600;
+    color: var(--adidas-grey-medium);
+    letter-spacing: 0.5px;
+}
+
+.detail-value {
+    font-size: 1.05rem;
+    font-weight: 600;
+}
+
+.welcome-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+/* SECCIONES Y TABLAS */
+.page-header-section {
+    margin-bottom: 2.5rem;
+}
+
+.page-header-section h1 {
+    font-family: var(--font-accent);
+    font-weight: 900;
+    font-size: 2.5rem;
+    text-transform: uppercase;
+    letter-spacing: -0.5px;
+}
+
+.page-header-section p {
+    color: var(--adidas-grey-medium);
+}
+
+.page-header-section.admin-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+@media (max-width: 768px) {
+    .page-header-section.admin-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+    }
+}
+
+.table-responsive-wrapper {
+    overflow-x: auto;
+    background-color: var(--adidas-white);
+    border: 1px solid var(--adidas-grey-border);
+    border-radius: 8px;
+    box-shadow: var(--shadow-sm);
+}
+
+.adidas-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.adidas-table th {
+    background-color: var(--adidas-black);
+    color: var(--adidas-white);
+    font-family: var(--font-accent);
+    font-weight: 600;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 1.2rem 1.5rem;
+}
+
+.adidas-table td {
+    padding: 1.2rem 1.5rem;
+    border-bottom: 1px solid var(--adidas-grey-border);
+    font-size: 0.95rem;
+    color: var(--adidas-grey-dark);
+}
+
+.adidas-table tbody tr {
+    transition: background-color var(--transition-fast);
+}
+
+.adidas-table tbody tr:hover {
+    background-color: var(--adidas-grey-light);
+}
+
+.empty-table-msg {
+    text-align: center;
+    color: var(--adidas-grey-medium);
+    padding: 3rem 1.5rem !important;
+    font-size: 1.1rem !important;
+}
+
+.product-name-col {
+    font-weight: 600;
+    color: var(--adidas-black);
+}
+
+.price-col {
+    font-family: var(--font-accent);
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.stock-badge {
+    padding: 0.25rem 0.6rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    border-radius: 20px;
+    display: inline-block;
+}
+
+.stock-badge.in-stock {
+    background-color: var(--success-bg);
+    color: var(--success-color);
+}
+
+.stock-badge.low-stock {
+    background-color: var(--warning-bg);
+    color: var(--warning-color);
+}
+
+.stock-badge.out-of-stock {
+    background-color: var(--error-bg);
+    color: var(--error-color);
+}
+
+.category-tag {
+    background-color: var(--adidas-grey-light);
+    border: 1px solid var(--adidas-grey-border);
+    color: var(--adidas-grey-dark);
+    padding: 0.2rem 0.5rem;
+    font-size: 0.8rem;
+    border-radius: 4px;
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+/* ACCIONES EN TABLAS */
+.actions-col {
+    white-space: nowrap;
+}
+
+.btn-action {
+    display: inline-block;
+    padding: 0.4rem 0.8rem;
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: all var(--transition-fast);
+    margin-right: 0.5rem;
+}
+
+.btn-action.edit {
+    background-color: var(--adidas-white);
+    color: var(--adidas-black);
+    border: 1.5px solid var(--adidas-black);
+}
+
+.btn-action.edit:hover {
+    background-color: var(--adidas-black);
+    color: var(--adidas-white);
+}
+
+.btn-action.delete {
+    background-color: var(--adidas-white);
+    color: var(--error-color);
+    border: 1.5px solid var(--error-color);
+}
+
+.btn-action.delete:hover {
+    background-color: var(--error-color);
+    color: var(--adidas-white);
+}
+
+/* FILTROS BÚSQUEDA Y RESULTADOS */
+.filters-summary {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    align-items: center;
+    margin-bottom: 1.5rem;
+    font-size: 0.85rem;
+}
+
+.filter-badge {
+    background-color: var(--adidas-black);
+    color: var(--adidas-white);
+    padding: 0.3rem 0.6rem;
+    border-radius: 4px;
+}
+
+.filter-badge strong {
+    font-weight: 600;
+}
+
+.back-link-container {
+    margin-bottom: 1.5rem;
+}
+
+.back-link {
+    color: var(--adidas-grey-medium);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: color var(--transition-fast);
+}
+
+.back-link:hover {
+    color: var(--adidas-black);
+}
